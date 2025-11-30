@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="az">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: sans-serif;
+      }
+      header {
+        background-color: blue;
+        height: 130px;
+        color: white;
+        font-size: 40px;
+        display: flex;
+        justify-content: center;
+        margin-bottom: 30px;
+      }
+      div {
+        margin-left: 5px;
+      }
+      form{
+        display: flex;
+        justify-content: space-between;
+        width: 500px;
+        height: 20px;
+      }
+      #text {
+        display: block;
+        height: 20px;
+        border: 1px solid gray;
+        margin-right: 5px;
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <p>Task Scheduler</p>
+    </header>
+    <div>
+      <form action="">
+        <input type="text" value="DS" name="" id="">
+        <select>
+          <option value="top">Top Priority</option>
+          <option value="low">Low Priority</option>
+        </select>
+        <input type="date">
+        <input type="button" value="Add Task"><br><br>
+      </form>
+    </div>
+    <div id="text"></div>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+.menu{
+    display: none;
+
+}
+.hamburger {
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+  }
+.hamburger div{
+     width: 30px;
+     height: 7px;
+     background-color: black;
+     transition: transform 0.3s ease, opacity 0.3s ease;
+
+}
+.hamburger {
+    display: flex;
+  }
+

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Form with Outline</title>
+  
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.form-container {
+  background-color: white;
+  padding: 30px 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  width: 350px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  outline: none; /* Başda outline yoxdur */
+  transition: outline 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+  outline: 2px solid #4a90e2; /* Fokuslandıqda mavi outline */
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #0b1546;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1a2467;
+}
+
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Bizimlə Əlaqə</h2>
+    <form>
+      <input type="text" placeholder="Adınız">
+      <input type="email" placeholder="Email ünvanınız">
+      <textarea placeholder="Mesajınız"></textarea>
+      <button type="submit">Göndər</button>
+    </form>
+  </div>
+</body>
+</html>

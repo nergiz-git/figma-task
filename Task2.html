@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="az">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        margin: 0;
+      }
+      header {
+        background-image: linear-gradient(to right, #1e1ebce2, #0a0446cd);
+        color: white;
+        font-style: italic;
+        font-weight: bold;
+        display: flex;
+        justify-content: center;
+        height: 80px;
+        font-size: 30px;
+      }
+      nav {
+        background-color: #1f2f4c;
+        color: white;
+        font-weight: bold;
+        display: flex;
+        justify-content: center;
+      }
+      ul {
+        padding: 0;
+        width: 380px;
+      }
+      ul,
+      li {
+        display: flex;
+        justify-content: space-around;
+      }
+      a {
+        color: white;
+        text-decoration: none;
+      }
+      .box {
+        background-color: aliceblue;
+        border-radius: 5px;
+        margin-bottom: 10px;
+        width: 270px;
+        height: 150px;
+        padding-left: 20px;
+        padding-top: 30px;
+        margin: 40px auto;
+      }
+      footer {
+        background-color: #1f2f4c;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: absolute;
+        bottom: 0;
+        min-width: 100vw;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <p>Flexbox Power Layout</p>
+    </header>
+    <nav>
+      <ul style="list-style-type: none">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="box">
+      <h3>Creative Design</h3>
+      <p>
+        Modern, clean, and flexible layouts built with pure CSS Flexbox and
+        enhanced font styles.
+      </p>
+    </div>
+    <main>
+      <div class="box">
+        <h3>Effortless Layout</h3>
+        <p>
+          With flex properties like direction, wrapping, and alignment, building
+          responsive pages is a breeze.
+        </p>
+      </div>
+    </main>
+    <footer>
+      <p>&copy; 2025 Powered by Front End Developer</p>
+    </footer>
+  </body>
+</html>
